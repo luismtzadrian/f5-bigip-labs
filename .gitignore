@@ -1,0 +1,11 @@
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+.env
+tokens.json
+credentials*
+secrets*
+*.log
+.DS_Store
